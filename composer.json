@@ -1,0 +1,40 @@
+{
+	"name": "flarum-lang/polish",
+	"description": "Polish Language Pack for Flarum",
+	"type": "flarum-extension",
+	"keywords": [
+		"flarum-locale"
+	],
+	"homepage": "https://github.com/flarum-lang/polish",
+	"license": "MIT",
+	"authors": [
+		{
+			"name": "rob006",
+			"homepage": "https://github.com/rob006",
+			"role": "Maintainer"
+		}
+	],
+	"support": {
+		"issues": "https://github.com/flarum-lang/polish/issues",
+		"forum": "https://discuss.flarum.org/d/18134",
+		"source": "https://github.com/flarum-lang/polish"
+	},
+	"require": {
+		"flarum/core": "^2.0"
+	},
+	"extra": {
+		"flarum-extension": {
+			"title": "Polish",
+			"category": "language",
+			"icon": {
+				"image": "icon.svg",
+				"backgroundSize": "cover",
+				"backgroundPosition": "center"
+			}
+		},
+		"flarum-locale": {
+			"code": "pl",
+			"title": "Polski"
+		}
+	}
+}
